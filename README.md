@@ -77,10 +77,10 @@ import 'goldpan/style.css';
 Or with `<script>` tags, no build step:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/goldpan@1/dist/goldpan.min.css">
-<script src="https://cdn.jsdelivr.net/npm/goldpan@1/dist/goldpan.global.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/goldpan@2/dist/goldpan.min.css">
+<script src="https://cdn.jsdelivr.net/npm/goldpan@2/dist/goldpan.global.min.js"></script>
 <!-- optional: languages -->
-<script src="https://cdn.jsdelivr.net/npm/goldpan@1/dist/locales/it.global.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/goldpan@2/dist/locales/it.global.min.js"></script>
 ```
 
 ## Quick start
